@@ -1,0 +1,58 @@
+/* ============================================================
+   Orders.css — Amazon orders history page
+   ============================================================ */
+
+.orders-page { background: var(--amz-light); min-height: 100vh; padding: 24px 0 60px; animation: fadeIn 0.3s ease; }
+.orders-container { max-width: 1050px; margin: 0 auto; padding: 0 16px; }
+.orders-title { font-size: 32px; font-weight: 400; margin-bottom: 22px; color: #0f1111; font-family: 'Playfair Display', serif; }
+
+.orders-empty { background: white; border-radius: var(--radius-xl); padding: 70px 40px; text-align: center; box-shadow: var(--shadow-md); animation: fadeInUp 0.4s ease; }
+.orders-empty h2 { font-size: 22px; font-weight: 500; margin-bottom: 22px; color: #333; font-family: 'Outfit', sans-serif; }
+.orders-shop-btn { background: linear-gradient(180deg, #ffe459, #ffd814); border: 1px solid #f0b800; padding: 11px 28px; border-radius: var(--radius-pill); font-size: 15px; cursor: pointer; font-weight: 700; font-family: 'Outfit', sans-serif; transition: var(--transition-spring); }
+.orders-shop-btn:hover { transform: translateY(-2px); box-shadow: var(--shadow-orange); }
+
+.order-card {
+  background: white; border-radius: var(--radius-xl);
+  margin-bottom: 22px; overflow: hidden;
+  border: 1.5px solid #e0e0e0;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition-smooth);
+  animation: fadeInUp 0.4s ease;
+}
+.order-card:hover { box-shadow: var(--shadow-md); border-color: #d0d0d0; }
+
+.order-header {
+  background: linear-gradient(180deg, #f5f5f5, #f0f0f0);
+  border-bottom: 1.5px solid #e8e8e8;
+  padding: 16px 22px;
+  display: flex; justify-content: space-between;
+  align-items: center; flex-wrap: wrap; gap: 12px;
+}
+.order-header-left { display: flex; gap: 32px; flex-wrap: wrap; }
+.oh-label { display: block; font-size: 10px; color: #666; font-weight: 800; letter-spacing: 0.8px; margin-bottom: 3px; text-transform: uppercase; }
+.oh-value { font-size: 14px; color: #0f1111; font-weight: 500; }
+.oh-link { color: var(--amz-link); cursor: pointer; font-weight: 600; }
+.oh-link:hover { color: var(--amz-orange); text-decoration: underline; }
+.order-header-right .oh-label { font-size: 12px; }
+
+.order-body { padding: 20px 22px; }
+.order-status { display: flex; align-items: center; gap: 10px; margin-bottom: 18px; }
+.status-dot { width: 12px; height: 12px; background: linear-gradient(135deg, #067d62, #059669); border-radius: 50%; flex-shrink: 0; box-shadow: 0 0 0 3px rgba(6,125,98,0.2); }
+.status-text { font-size: 20px; font-weight: 700; color: var(--amz-green); font-family: 'Outfit', sans-serif; }
+
+.order-items { display: flex; flex-direction: column; gap: 14px; }
+.order-item { display: flex; justify-content: space-between; align-items: flex-start; padding-bottom: 14px; border-bottom: 1px solid #f5f5f5; }
+.order-item:last-child { border-bottom: none; padding-bottom: 0; }
+.oi-title { font-size: 15px; color: #0f1111; margin-bottom: 4px; font-weight: 500; }
+.oi-qty { font-size: 13px; color: #777; margin-bottom: 4px; }
+.oi-price { font-size: 15px; font-weight: 700; color: #0f1111; }
+.oi-actions { display: flex; flex-direction: column; gap: 8px; }
+.oi-btn { background: white; border: 1.5px solid #d0d0d0; border-radius: var(--radius-pill); padding: 8px 18px; font-size: 13px; cursor: pointer; white-space: nowrap; font-family: 'Outfit', sans-serif; font-weight: 600; transition: var(--transition-smooth); }
+.oi-btn:hover { background: #fff8e6; border-color: var(--amz-gold); color: var(--amz-orange); transform: translateY(-1px); }
+.no-items { color: #999; font-size: 14px; }
+
+/* ── Loading ─────────────────────────────────────────────────── */
+.orders-loading { max-width: 1050px; margin: 24px auto; padding: 0 16px; display: flex; flex-direction: column; gap: 18px; }
+.order-skeleton { background: white; border-radius: var(--radius-xl); overflow: hidden; box-shadow: var(--shadow-sm); }
+.sk-header { height: 64px; background: linear-gradient(90deg, #f0f0f0 25%, #e8e8e8 50%, #f0f0f0 75%); background-size: 1000px 100%; animation: shimmer 1.6s infinite; }
+.sk-body { height: 130px; background: linear-gradient(90deg, #fafafa 25%, #f5f5f5 50%, #fafafa 75%); background-size: 1000px 100%; animation: shimmer 1.6s infinite; }

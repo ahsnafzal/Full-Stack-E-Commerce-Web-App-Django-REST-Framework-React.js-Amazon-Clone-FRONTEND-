@@ -1,0 +1,150 @@
+/* ============================================================
+   Footer.css — Amazon-style footer
+   ============================================================ */
+
+.footer {
+  background: linear-gradient(180deg, #232f3e 0%, #1a2533 100%);
+  color: #ddd;
+  font-family: 'Outfit', 'Amazon Ember', sans-serif;
+  margin-top: auto;
+}
+
+/* ── Back to top ─────────────────────────────────────────────── */
+.footer-top-btn {
+  background: linear-gradient(180deg, #37475a 0%, #2d3c4e 100%);
+  text-align: center;
+  padding: 14px;
+  font-size: 13px;
+  font-weight: 500;
+  color: white;
+  cursor: pointer;
+  letter-spacing: 0.3px;
+  transition: background 0.2s ease;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+.footer-top-btn:hover {
+  background: linear-gradient(180deg, #4a5568 0%, #37475a 100%);
+}
+
+/* ── Main links grid ─────────────────────────────────────────── */
+.footer-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 44px 24px 36px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+}
+@media (max-width: 900px) { .footer-main { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 500px) { .footer-main { grid-template-columns: 1fr; gap: 24px; padding: 28px 20px; } }
+
+.footer-col-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 14px;
+  letter-spacing: 0.2px;
+}
+
+.footer-links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+.footer-links a {
+  font-size: 13px;
+  color: #c8c8c8;
+  text-decoration: none;
+  transition: color 0.15s ease;
+  line-height: 1.5;
+}
+.footer-links a:hover { color: white; text-decoration: underline; }
+
+/* ── Divider ─────────────────────────────────────────────────── */
+.footer-divider {
+  border: none;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  margin: 0 24px;
+}
+
+/* ── Bottom bar ──────────────────────────────────────────────── */
+.footer-bottom {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 24px 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+.footer-logo-area {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.footer-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: white;
+  text-decoration: none;
+  letter-spacing: -1.5px;
+  font-style: italic;
+  transition: opacity 0.15s;
+}
+.footer-logo span { color: var(--amz-orange); }
+.footer-logo:hover { opacity: 0.85; }
+
+.footer-locale {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.locale-btn {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.3);
+  color: #ddd;
+  padding: 6px 14px;
+  border-radius: 4px;
+  font-size: 12px;
+  cursor: pointer;
+  font-family: 'Outfit', sans-serif;
+  transition: all 0.15s ease;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.locale-btn:hover {
+  border-color: white;
+  color: white;
+  background: rgba(255,255,255,0.06);
+}
+
+.footer-legal {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.footer-legal a {
+  font-size: 12px;
+  color: #aaa;
+  text-decoration: none;
+  transition: color 0.15s;
+}
+.footer-legal a:hover { color: white; text-decoration: underline; }
+.footer-legal span {
+  font-size: 12px;
+  color: #888;
+}
+
+@media (max-width: 600px) {
+  .footer-legal { flex-direction: column; align-items: center; gap: 8px; }
+}
